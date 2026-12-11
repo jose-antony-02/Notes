@@ -1,8 +1,8 @@
 # 📝 Notes
 
-Things I've learned while building real projects, written so I can **explain them to someone else**.
+Clear, practical explanations of the tech I use to build real projects: cloud hosting, security, Git, testing and app design. Each topic covers **what it is, how it works, and how I've used it**.
 
-Every note follows the same [template](TEMPLATE.md): a one-sentence answer, a simple explanation with an everyday analogy, how it works, how I used it, and common questions.
+Every note follows the same [structure](TEMPLATE.md): a one-sentence answer, a simple explanation, how it works, real examples from my projects, and common questions.
 
 ## Index
 
