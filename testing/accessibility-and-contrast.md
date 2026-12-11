@@ -2,7 +2,7 @@
 
 > **In one sentence:** accessibility means everyone can use the app, including people with low vision, screen readers or only a keyboard, and colour contrast (how much text stands out from its background) is one of the most common and easiest things to get right.
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 Grey text on a dark grey background might look stylish, but outdoors in bright sun, **nobody** can read it, not just people with poor eyesight. Accessible design usually makes things better for **everyone**.
 

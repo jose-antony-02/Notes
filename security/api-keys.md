@@ -2,7 +2,7 @@
 
 > **In one sentence:** some keys are designed to sit inside an app where anyone can see them (public or publishable keys), and others unlock everything and must never leave a server or a password manager (secret keys).
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 A **public key** is like a **building's street address**: everyone can know it, and it only gets you to the front desk, where security checks who you are.
 

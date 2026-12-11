@@ -2,7 +2,7 @@
 
 > **In one sentence:** Cloudflare runs a huge network of servers in 300+ cities that delivers websites quickly and safely, and can host a website for you.
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 Think of your website as a **book**.
 

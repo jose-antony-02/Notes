@@ -2,9 +2,9 @@
 
 > **In one sentence:** what it is, in plain words.
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
-An everyday analogy that makes it click. This is the answer for "so what is it?"
+A short explanation with an everyday analogy that makes it click. This is the answer for "so what is it?"
 
 ## How it works
 

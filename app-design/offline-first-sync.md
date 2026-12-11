@@ -2,7 +2,7 @@
 
 > **In one sentence:** an offline-first app saves every change on the device straight away, then quietly uploads it when there's a connection and downloads changes made elsewhere, so it works with bad Wi-Fi and stays the same on phone and computer.
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 It's like writing letters in a **notebook with an outbox tray**. You write whenever you like. When the postman comes (you're online), everything in the tray goes out, and any letters for you come in. You never wait for the postman to keep writing.
 

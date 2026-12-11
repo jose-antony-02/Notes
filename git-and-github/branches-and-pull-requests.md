@@ -2,7 +2,7 @@
 
 > **In one sentence:** a branch is a separate copy of the project where you can make changes safely, and a pull request (PR) is a request to bring those changes into the main version, where they can be reviewed and tested first.
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 `main` is the **published book**. A branch is a **photocopy** you scribble on. When your edits are good, a pull request says: "please put my edits into the real book". Someone (or an automatic check) reads them first, and only then do they go in.
 
