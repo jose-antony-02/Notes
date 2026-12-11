@@ -2,7 +2,7 @@
 
 > **In one sentence:** Supabase is an open-source "back end in a box": a real Postgres database plus sign-in, file storage and an automatic API, so an app can save data without you writing a server.
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 Building an app normally needs a **kitchen** (a server) behind the restaurant (the app). Supabase is like **renting a fully equipped kitchen**: the fridge (database), the door lock (sign-in) and the waiters (the API that carries data back and forth) are all there. You just cook.
 

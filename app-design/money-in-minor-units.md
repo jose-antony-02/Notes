@@ -2,7 +2,7 @@
 
 > **In one sentence:** computers can't store most decimals exactly, so money should be stored as whole numbers of the smallest unit (paise, cents, dirhams), with QAR 12.50 stored as `1250`.
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 Ask a computer `0.1 + 0.2` and it says **0.30000000000000004**. That's fine for a game score, but not for a bank balance. If you count in **cents** instead (`10 + 20 = 30`), the answer is always exact.
 

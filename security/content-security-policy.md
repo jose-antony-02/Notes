@@ -2,7 +2,7 @@
 
 > **In one sentence:** security headers are instructions a website sends to the browser, like "only run my own code, only talk to these servers, never let other sites frame me", so the browser blocks attacks even if something slips through.
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 It's a **guest list at the door**. The website tells the browser: "these are the only places my page may load code from or send data to." Anything not on the list is turned away, even if it somehow got inside.
 

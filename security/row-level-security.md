@@ -2,7 +2,7 @@
 
 > **In one sentence:** Row-Level Security is a database rule that decides, row by row, which data each signed-in user may see or change, so the database itself refuses to hand out anyone else's data.
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 Imagine a **bank's safe-deposit room**. Everyone walks through the same door, but each person's key opens **only their own box**. Even if someone asks the staff for "all the boxes", they only ever get theirs.
 

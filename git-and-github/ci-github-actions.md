@@ -2,7 +2,7 @@
 
 > **In one sentence:** CI (continuous integration) means every change you push is automatically built and tested on a fresh machine, so you find out straight away if something broke.
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 It's a **quality inspector at the factory door**. Every time you send out a new batch (push code), the inspector runs every check. A green ✅ means good to ship, and a red ❌ means something broke, and here's what.
 

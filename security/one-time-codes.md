@@ -2,7 +2,7 @@
 
 > **In one sentence:** instead of a password, the app emails you a short code that works once and expires, and typing it proves you own that email address.
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 It's like a **delivery driver asking for the code** that was texted to you. There's no password to remember or steal: whoever can read your inbox right now is you.
 

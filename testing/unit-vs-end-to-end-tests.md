@@ -2,7 +2,7 @@
 
 > **In one sentence:** unit tests check small pieces of code on their own (fast, exact), while end-to-end tests drive the real app in a browser like a person would (slower, but they catch what users actually hit).
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 Building a car:
 

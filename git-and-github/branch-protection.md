@@ -2,7 +2,7 @@
 
 > **In one sentence:** branch protection is a set of GitHub rules on an important branch (usually `main`), such as "no force-pushes", "no deleting" and "tests must pass before merging", so mistakes can't wreck the version that matters.
 
-## Explain it to a friend (30 seconds)
+## In simple terms
 
 It's the **lock on the master copy**. You can still propose changes, but nobody can tear out pages (force-push), throw the book away (delete), or add pages that failed inspection (failing tests).
 
