@@ -8,4 +8,29 @@ Every note follows the same [template](TEMPLATE.md): a one-sentence answer, a 30
 
 <!-- One line per note: [Topic](path) followed by its one-sentence answer -->
 
-*Notes are on their way.*
+### ☁️ Cloud
+- [Cloudflare](cloud/cloudflare.md): a worldwide network of servers that delivers and hosts websites fast and safely
+- [Supabase](cloud/supabase.md): an open-source "back end in a box", with a database, sign-in and an automatic API
+
+### 🔒 Security
+- [Row-Level Security](security/row-level-security.md): database rules so each user can only see and change their own rows
+- [API keys: public vs secret](security/api-keys.md): which keys can sit in an app, and which must never leave a server
+- [Sign-in with one-time codes](security/one-time-codes.md): a code emailed to you instead of a password
+- [Content Security Policy](security/content-security-policy.md): a guest list telling the browser what a page may load and talk to
+
+### 🌿 Git and GitHub
+- [Branches and pull requests](git-and-github/branches-and-pull-requests.md): work on a copy, then ask to merge it in after checks
+- [CI with GitHub Actions](git-and-github/ci-github-actions.md): every push is built and tested automatically
+- [Branch protection](git-and-github/branch-protection.md): rules that stop force-pushes, deletion and untested merges
+
+### 🧪 Testing
+- [Unit vs end-to-end tests](testing/unit-vs-end-to-end-tests.md): checking the parts vs test-driving the whole app
+- [Accessibility and colour contrast](testing/accessibility-and-contrast.md): making apps usable for everyone, starting with readable text
+
+### 🧩 App design
+- [Money as whole numbers](app-design/money-in-minor-units.md): store QAR 12.50 as `1250`, because computers can't do exact decimals
+- [Offline-first and sync](app-design/offline-first-sync.md): save on the device first, sync when online
+
+## Adding a note
+
+Copy [TEMPLATE.md](TEMPLATE.md) into the right folder, fill in the five parts, and add a line to the index above.
