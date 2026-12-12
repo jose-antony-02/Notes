@@ -41,6 +41,14 @@ A: In apps that talk to the database directly (like with Supabase), the app's co
 **Q: Does RLS slow things down?**
 A: Slightly. Writing `(select auth.uid())` in policies and indexing the `user_id` column keeps it fast.
 
+## Other approaches
+
+- **Your own server (API) checks access**: every request goes through code you write, which decides what each user may see. Flexible, but more to build and host.
+- **Firebase Security Rules**: the same idea as RLS, written in Firebase's own rule language.
+- **Checks only in the app**: hiding data in the screen code. **Not real security**, because anyone can call the database directly.
+
+I used RLS because the app talks straight to the database with no server in between, so the rules have to live in the database. See also [choosing a cloud database](../cloud/choosing-a-database.md).
+
 ## Learn more
 
 - [Supabase: Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security)
