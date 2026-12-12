@@ -61,6 +61,15 @@ A: GitHub **stores the code**. Cloudflare **runs and serves the website** built 
 **Q: How is it different from Vercel or Netlify?**
 A: They do the same job (hosting sites from Git). Cloudflare's network is one of the largest, and its free plan is very generous.
 
+## Alternatives
+
+- **Vercel**: great for Next.js apps; the free plan is for personal use and stops at its limits.
+- **Netlify**: easy and popular; the free plan uses credits that run out quickly.
+- **GitHub Pages**: simplest for a public repo; not allowed for businesses.
+- **Firebase Hosting**: a good fit if the rest of the app is already on Firebase.
+
+I picked Cloudflare Pages for the generous free plan and a preview link for every branch. Prices and free plans: [choosing website hosting](choosing-hosting.md).
+
 ## Learn more
 
 - [Cloudflare Pages docs](https://developers.cloudflare.com/pages/)
