@@ -39,6 +39,15 @@ A: Yes. You'll use it in sunlight, tired, or one-handed on a phone. The same fix
 **Q: Can automated tools find everything?**
 A: No, maybe a third of issues. Try the app with only a keyboard, and with a screen reader (TalkBack on Android).
 
+## Alternatives
+
+- **Lighthouse** (built into Chrome): a quick accessibility score for one page.
+- **WAVE**: a browser extension that marks problems on the page.
+- **Pa11y**: a command-line checker that can run in CI.
+- **Manual checks**: a screen reader (TalkBack on Android) and keyboard-only use. Automated tools only catch part of the problems.
+
+I used axe inside the Playwright tests so every page is checked on every push. See [choosing test tools](choosing-test-tools.md).
+
 ## Learn more
 
 - [WCAG quick reference](https://www.w3.org/WAI/WCAG22/quickref/) · [axe](https://www.deque.com/axe/)
