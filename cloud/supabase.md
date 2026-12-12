@@ -38,6 +38,15 @@ A: Both are "back end in a box". Supabase uses a **standard SQL database** (Post
 **Q: If anyone can see the public key, can anyone read my data?**
 A: No. The key only lets requests in. Row-Level Security then shows each user **only their own rows**, and shows nothing to someone not signed in.
 
+## Alternatives
+
+- **Neon**: Postgres database only, with no built-in sign-in.
+- **Firebase (Firestore)**: a NoSQL database plus sign-in, from Google.
+- **MongoDB Atlas**: a NoSQL document database.
+- **PocketBase**: free and open source, but you run the server yourself.
+
+I picked Supabase because a real SQL database, sign-in and Row-Level Security come together. Prices and free plans: [choosing a cloud database](choosing-a-database.md).
+
 ## Learn more
 
 - [Supabase docs](https://supabase.com/docs)
