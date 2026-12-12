@@ -17,7 +17,7 @@ It's like a **delivery driver asking for the code** that was texted to you. Ther
 - The device then keeps you signed in (a **session**), so you only do this occasionally.
 - **Magic links** are the same idea with a link instead of a code. On phones, links often open in the email app's own browser instead of Chrome, which signs you in **in the wrong place**. Codes avoid that.
 - **Closing sign-ups** means the code is only sent to accounts that already exist, so strangers can't create one.
-- Built-in email senders are **rate-limited** (a few emails an hour). Real apps connect their own email service.
+- Built-in email senders are **rate-limited** (Supabase's allows only 2 emails an hour). Real apps connect their own email service.
 
 ## How I used it
 
