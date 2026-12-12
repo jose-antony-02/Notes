@@ -22,12 +22,12 @@ It can be set in **Settings → Branches**, or with the API:
 gh api -X PUT repos/OWNER/REPO/branches/main/protection --input rules.json
 ```
 
-**Cost:** free on **public** repos. On **private** repos it needs **GitHub Pro** (the API answers "Upgrade to GitHub Pro or make this repository public").
+**Cost:** free on **public** repos. On **private** repos it needs a **paid plan**: the API answers "Upgrade to GitHub Pro or make this repository public", and GitHub's pricing page lists it from **Team**. Prices: [choosing a CI service](choosing-ci.md#related-branch-protection-on-private-repos).
 
 ## How I used it
 
 - This **Notes** repo is public, so `main` is protected for free: no force-pushes, no deletion.
-- For a private app repo, protection would have needed GitHub Pro. The free alternatives were:
+- For a private app repo, protection would have needed a paid plan. The free alternatives were:
   - a working rule: changes go through PRs, and merge only with green tests,
   - the hosting build running the tests first, so a failing build never replaces the live version.
 
