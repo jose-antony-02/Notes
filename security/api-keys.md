@@ -34,6 +34,14 @@ A: No. It stays in the Git history, and bots scan GitHub for keys within minutes
 **Q: Then why hide public keys in `.env` files at all?**
 A: Mostly for convenience: different values for test and live, and one place to change them.
 
+## Other approaches
+
+- **A small server or "edge function" holds the secret**: the app calls your function, and the function calls the service. Needed whenever a key must stay secret.
+- **Sign-in tokens**: after signing in, each user gets their own short-lived token, so access is per person instead of one shared key.
+- **Short-lived or restricted keys**: keys that expire, or only work from certain websites, limit the damage if one leaks.
+
+In my apps, only the **public** key goes into the browser, and RLS decides what it can reach. Secret keys never leave the server side.
+
 ## Learn more
 
 - [GitHub: secret scanning](https://docs.github.com/en/code-security/secret-scanning)
