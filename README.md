@@ -2,7 +2,7 @@
 
 Clear, practical explanations of the tech I use to build real projects: cloud hosting, security, Git, testing and app design. Each topic covers **what it is, how it works, and how I've used it**.
 
-Every note follows the same [structure](TEMPLATE.md): a one-sentence answer, a simple explanation, how it works, real examples from my projects, and common questions.
+Every note follows the same [structure](TEMPLATE.md): a one-sentence answer, a simple explanation, how it works, real examples from my projects, common questions, and the alternatives.
 
 ## Index
 
@@ -31,6 +31,16 @@ Every note follows the same [structure](TEMPLATE.md): a one-sentence answer, a s
 - [Money as whole numbers](app-design/money-in-minor-units.md): store QAR 12.50 as `1250`, because computers can't do exact decimals
 - [Offline-first and sync](app-design/offline-first-sync.md): save on the device first, sync when online
 
+## Comparisons
+
+Side-by-side options with real prices and free plans. Each page shows the date its prices were checked.
+
+- [Choosing website hosting](cloud/choosing-hosting.md): Cloudflare Pages, Vercel, Netlify, GitHub Pages, Firebase Hosting
+- [Choosing a cloud database](cloud/choosing-a-database.md): Supabase, Neon, Firebase, MongoDB Atlas, PocketBase
+- [Choosing a sign-in method and provider](security/choosing-sign-in.md): email codes, magic links, passkeys; Supabase Auth, Firebase Auth, Clerk, Auth0
+- [Choosing a CI service](git-and-github/choosing-ci.md): GitHub Actions, GitLab CI, CircleCI
+- [Choosing test tools](testing/choosing-test-tools.md): Vitest, Jest, Playwright, Cypress
+
 ## Adding a note
 
-Copy [TEMPLATE.md](TEMPLATE.md) into the right folder, fill in the five parts, and add a line to the index above.
+Copy [TEMPLATE.md](TEMPLATE.md) into the right folder, fill in each part, and add a line to the index above.
