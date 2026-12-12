@@ -33,6 +33,15 @@ A: Usually. There's no password to reuse or leak. Your security becomes your **e
 **Q: What's the difference between OTP and 2FA?**
 A: Here, the code **is** the sign-in. With 2FA, a code is an **extra** step after a password.
 
+## Alternatives
+
+- **Magic links**: one tap, but on phones they can open in the wrong browser.
+- **Passwords**: familiar, but people reuse weak ones.
+- **Social sign-in** ("Continue with Google"): fastest for users, but depends on another company.
+- **Passkeys**: fingerprint or face unlock; the most secure, but newer.
+
+I picked email codes because they work reliably on Android. Methods, providers and prices: [choosing a sign-in method](choosing-sign-in.md).
+
 ## Learn more
 
 - [Supabase: passwordless email login](https://supabase.com/docs/guides/auth/auth-email-passwordless)
