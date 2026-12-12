@@ -34,6 +34,14 @@ A: Rounding errors still pile up across thousands of transactions, and some curr
 **Q: Isn't there a decimal type for this?**
 A: Databases have one (`numeric`), but JavaScript doesn't natively. Integers work everywhere and are simple.
 
+## Other approaches
+
+- **Decimal types**: a database `numeric` column, or a decimal library in code, stores exact decimals.
+- **Floating-point numbers**: simple, but `0.1 + 0.2` isn't exactly `0.3`. **Avoid for money.**
+- **Money libraries** (such as Dinero.js): handle amounts, currencies and rounding for you.
+
+I used whole numbers of the smallest unit because they're exact, fast and simple, and work the same in the app and the database.
+
 ## Learn more
 
 - [What every programmer should know about floating point](https://floating-point-gui.de/)

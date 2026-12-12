@@ -19,6 +19,10 @@ Real examples from projects I've built.
 **Q: …?**
 A: …
 
+## Alternatives
+
+Other tools or approaches that do the same job, and why I picked this one. For tools, link to the matching comparison page for prices and free plans (prices live only there, with the date they were checked).
+
 ## Learn more
 
 - Links to good official docs or articles

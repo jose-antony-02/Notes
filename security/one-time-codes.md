@@ -17,7 +17,7 @@ It's like a **delivery driver asking for the code** that was texted to you. Ther
 - The device then keeps you signed in (a **session**), so you only do this occasionally.
 - **Magic links** are the same idea with a link instead of a code. On phones, links often open in the email app's own browser instead of Chrome, which signs you in **in the wrong place**. Codes avoid that.
 - **Closing sign-ups** means the code is only sent to accounts that already exist, so strangers can't create one.
-- Built-in email senders are **rate-limited** (a few emails an hour). Real apps connect their own email service.
+- Built-in email senders are **rate-limited** (Supabase's allows only 2 emails an hour). Real apps connect their own email service.
 
 ## How I used it
 
@@ -32,6 +32,15 @@ A: Usually. There's no password to reuse or leak. Your security becomes your **e
 
 **Q: What's the difference between OTP and 2FA?**
 A: Here, the code **is** the sign-in. With 2FA, a code is an **extra** step after a password.
+
+## Alternatives
+
+- **Magic links**: one tap, but on phones they can open in the wrong browser.
+- **Passwords**: familiar, but people reuse weak ones.
+- **Social sign-in** ("Continue with Google"): fastest for users, but depends on another company.
+- **Passkeys**: fingerprint or face unlock; the most secure, but newer.
+
+I picked email codes because they work reliably on Android. Methods, providers and prices: [choosing a sign-in method](choosing-sign-in.md).
 
 ## Learn more
 

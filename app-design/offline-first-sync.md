@@ -42,6 +42,14 @@ A: Then the app is useless on a weak connection, and every tap waits for the net
 **Q: Is "last write wins" always right?**
 A: It's simple and fine for one person's data. Collaborative apps (like shared documents) need smarter merging (CRDTs).
 
+## Other approaches
+
+- **Online-only**: every action talks to the server. Simplest, but the app is useless without a connection.
+- **Built-in real-time sync**: Firebase and similar services cache data and sync it for you.
+- **Sync engines and CRDTs** (such as PowerSync, ElectricSQL, or Yjs): libraries that handle merging changes from many devices.
+
+I built a small outbox myself because the app is simple (one person, few devices) and it keeps full control of the data. See also [choosing a cloud database](../cloud/choosing-a-database.md).
+
 ## Learn more
 
 - [Local-first software (Ink & Switch)](https://www.inkandswitch.com/local-first/)

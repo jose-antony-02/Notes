@@ -22,12 +22,12 @@ It can be set in **Settings → Branches**, or with the API:
 gh api -X PUT repos/OWNER/REPO/branches/main/protection --input rules.json
 ```
 
-**Cost:** free on **public** repos. On **private** repos it needs **GitHub Pro** (the API answers "Upgrade to GitHub Pro or make this repository public").
+**Cost:** free on **public** repos. On **private** repos it needs a **paid plan**: the API answers "Upgrade to GitHub Pro or make this repository public", and GitHub's pricing page lists it from **Team**. Prices: [choosing a CI service](choosing-ci.md#related-branch-protection-on-private-repos).
 
 ## How I used it
 
 - This **Notes** repo is public, so `main` is protected for free: no force-pushes, no deletion.
-- For a private app repo, protection would have needed GitHub Pro. The free alternatives were:
+- For a private app repo, protection would have needed a paid plan. The free alternatives were:
   - a working rule: changes go through PRs, and merge only with green tests,
   - the hosting build running the tests first, so a failing build never replaces the live version.
 
@@ -35,6 +35,15 @@ gh api -X PUT repos/OWNER/REPO/branches/main/protection --input rules.json
 
 **Q: What is a force-push?**
 A: Pushing a history that **replaces** what's on GitHub instead of adding to it. It can delete commits. Sometimes it's useful on your own branch, but it's dangerous on `main`.
+
+## Other approaches
+
+- **Rulesets**: GitHub's newer, more flexible version of branch rules, which can cover many branches at once.
+- **A team habit**: "only merge through a PR with green tests". Free, but nothing enforces it.
+- **The hosting build runs the tests**: a failing build never replaces the live site.
+- **GitLab protected branches**: the same idea on GitLab.
+
+Plan costs: [choosing a CI service](choosing-ci.md#related-branch-protection-on-private-repos).
 
 ## Learn more
 

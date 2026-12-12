@@ -49,6 +49,14 @@ A: Enough that you'd trust a change without clicking through everything yourself
 **Q: Why run tests on a fake database?**
 A: So tests never touch real data. Mine used an in-memory stand-in that even mimics the real security rules.
 
+## Alternatives
+
+- **Jest** instead of Vitest: the long-time standard unit test runner; slower with modern tools.
+- **Cypress** instead of Playwright: a friendly interactive runner; parallel runs need its paid Cloud.
+- **Integration tests**: a middle layer that tests a few parts working together, without a full browser.
+
+I picked Vitest and Playwright. Details and prices: [choosing test tools](choosing-test-tools.md).
+
 ## Learn more
 
 - [Vitest](https://vitest.dev) · [Playwright](https://playwright.dev)

@@ -47,6 +47,14 @@ A: **CI** checks every change. **CD** (continuous deployment) automatically puts
 **Q: Can CI stop a broken change from going live?**
 A: Yes, with **branch protection**: "require these checks to pass before merging". It's free on public repos. On private repos it needs a paid GitHub plan.
 
+## Alternatives
+
+- **GitLab CI**: built into GitLab; the free plan has 400 minutes a month.
+- **CircleCI**: fast machine options for big builds.
+- **Running tests in the hosting build**: the host runs the tests before publishing, so a failing build never goes live.
+
+I picked GitHub Actions because the code already lives on GitHub and public repos run free. Prices and free plans: [choosing a CI service](choosing-ci.md).
+
 ## Learn more
 
 - [GitHub Actions docs](https://docs.github.com/en/actions)
