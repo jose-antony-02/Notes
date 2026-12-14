@@ -67,6 +67,8 @@ A: They do the same job (hosting sites from Git). Cloudflare's network is one of
 - **Netlify**: easy and popular; the free plan uses credits that run out quickly.
 - **GitHub Pages**: simplest for a public repo; not allowed for businesses.
 - **Firebase Hosting**: a good fit if the rest of the app is already on Firebase.
+- **AWS (Amplify, CloudFront) and Azure Static Web Apps**: choose them when the rest of the system already lives in that cloud; more setup.
+- **Render and Fly.io**: choose them when you need a long-running server, not just static files and edge functions.
 
 I picked Cloudflare Pages for the generous free plan and a preview link for every branch. Prices and free plans: [choosing website hosting](choosing-hosting.md).
 

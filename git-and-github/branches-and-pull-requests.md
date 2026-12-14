@@ -42,11 +42,13 @@ A: Then every mistake goes live straight away. A branch and PR give you a place 
 **Q: What's a "draft" PR?**
 A: A PR marked as not ready to merge yet. It's useful for showing work in progress.
 
-## Other approaches
+## Alternatives
 
 - **Committing straight to `main`**: fine for a solo scratch project, risky for anything live.
-- **Trunk-based development**: very short-lived branches merged several times a day, often behind feature switches.
-- **GitLab merge requests / Bitbucket pull requests**: the same idea on other platforms.
+- **Trunk-based development**: very short-lived branches merged several times a day, often behind feature switches. Choose it for fast-moving teams with strong automated tests.
+- **Gitflow**: long-lived develop and release branches. Choose it when you ship numbered versions and support several at once.
+- **GitLab merge requests / Bitbucket pull requests**: the same idea on other platforms. Choose them if the code lives there.
+- **Pair or mob programming**: review happens live while writing, so there is less need for a separate PR.
 
 I use branches and PRs so every change can be reviewed and tested before it reaches `main`.
 

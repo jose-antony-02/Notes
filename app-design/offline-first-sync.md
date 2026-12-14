@@ -42,11 +42,13 @@ A: Then the app is useless on a weak connection, and every tap waits for the net
 **Q: Is "last write wins" always right?**
 A: It's simple and fine for one person's data. Collaborative apps (like shared documents) need smarter merging (CRDTs).
 
-## Other approaches
+## Alternatives
 
-- **Online-only**: every action talks to the server. Simplest, but the app is useless without a connection.
-- **Built-in real-time sync**: Firebase and similar services cache data and sync it for you.
-- **Sync engines and CRDTs** (such as PowerSync, ElectricSQL, or Yjs): libraries that handle merging changes from many devices.
+- **Online-only**: every action talks to the server. Simplest, but the app is useless without a connection. Choose it when the data is always live, like a chat or a booking site.
+- **Built-in real-time sync** (Firebase Firestore, Realm): the service caches data and syncs it for you. Choose it to skip writing sync code, at the cost of being tied to that service.
+- **Sync engines** (PowerSync, ElectricSQL): keep a local database in step with a server database such as Postgres. Choose one when many devices or lots of data make a hand-built outbox too fragile.
+- **CRDT libraries** (Yjs, Automerge): merge edits from many people automatically. Choose them for shared documents edited by several people at once.
+- **PouchDB with CouchDB**: a long-standing pair that syncs a browser database with a server. Choose it for simple document data.
 
 I built a small outbox myself because the app is simple (one person, few devices) and it keeps full control of the data. See also [choosing a cloud database](../cloud/choosing-a-database.md).
 

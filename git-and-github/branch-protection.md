@@ -36,12 +36,13 @@ gh api -X PUT repos/OWNER/REPO/branches/main/protection --input rules.json
 **Q: What is a force-push?**
 A: Pushing a history that **replaces** what's on GitHub instead of adding to it. It can delete commits. Sometimes it's useful on your own branch, but it's dangerous on `main`.
 
-## Other approaches
+## Alternatives
 
-- **Rulesets**: GitHub's newer, more flexible version of branch rules, which can cover many branches at once.
-- **A team habit**: "only merge through a PR with green tests". Free, but nothing enforces it.
-- **The hosting build runs the tests**: a failing build never replaces the live site.
-- **GitLab protected branches**: the same idea on GitLab.
+- **Rulesets**: GitHub's newer, more flexible version of branch rules, which can cover many branches at once. Choose them when you manage several branches or repos.
+- **A team habit**: "only merge through a PR with green tests". Free, but nothing enforces it. Fine for a solo project.
+- **The hosting build runs the tests**: a failing build never replaces the live site. Choose it as a backstop, since it doesn't stop bad code being merged.
+- **GitLab protected branches and Bitbucket branch restrictions**: the same idea on other platforms. Choose them if the code lives there.
+- **Git hooks** (such as Husky): checks that run on your own machine before a commit or push. Quick feedback, but anyone can skip them.
 
 Plan costs: [choosing a CI service](choosing-ci.md#related-branch-protection-on-private-repos).
 

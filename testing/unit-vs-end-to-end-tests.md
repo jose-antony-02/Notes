@@ -53,6 +53,7 @@ A: So tests never touch real data. Mine used an in-memory stand-in that even mim
 
 - **Jest** instead of Vitest: the long-time standard unit test runner; slower with modern tools.
 - **Cypress** instead of Playwright: a friendly interactive runner; parallel runs need its paid Cloud.
+- **Selenium** and **WebdriverIO** instead of Playwright: older browser-driving tools; choose them for legacy suites or unusual browser needs.
 - **Integration tests**: a middle layer that tests a few parts working together, without a full browser.
 
 I picked Vitest and Playwright. Details and prices: [choosing test tools](choosing-test-tools.md).

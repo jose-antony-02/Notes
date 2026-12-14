@@ -44,6 +44,8 @@ A: No. The key only lets requests in. Row-Level Security then shows each user **
 - **Firebase (Firestore)**: a NoSQL database plus sign-in, from Google.
 - **MongoDB Atlas**: a NoSQL document database.
 - **PocketBase**: free and open source, but you run the server yourself.
+- **Appwrite**: open source "back end in a box" like Supabase, with its own database; choose it if you prefer its tools or want to self-host.
+- **AWS Amplify**: choose it when you're already deep in AWS; more setup.
 
 I picked Supabase because a real SQL database, sign-in and Row-Level Security come together. Prices and free plans: [choosing a cloud database](choosing-a-database.md).
 

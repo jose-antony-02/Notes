@@ -51,6 +51,8 @@ A: Yes, with **branch protection**: "require these checks to pass before merging
 
 - **GitLab CI**: built into GitLab; the free plan has 400 minutes a month.
 - **CircleCI**: fast machine options for big builds.
+- **Jenkins**: self-hosted and very flexible; choose it when you must run CI on your own machines, but you maintain it.
+- **Bitbucket Pipelines and Azure Pipelines**: choose them if the code or team already lives on Atlassian or Azure.
 - **Running tests in the hosting build**: the host runs the tests before publishing, so a failing build never goes live.
 
 I picked GitHub Actions because the code already lives on GitHub and public repos run free. Prices and free plans: [choosing a CI service](choosing-ci.md).

@@ -42,11 +42,13 @@ A: React escapes text, which prevents most injection. CSP is a **second layer** 
 **Q: How do I check a site's headers?**
 A: Browser developer tools → Network → click the page → Response Headers. Or the free [securityheaders.com](https://securityheaders.com).
 
-## Other approaches
+## Alternatives
 
-- **A `<meta>` tag in the HTML** instead of a header: works for most rules, but not all (for example, it can't block the page being framed).
+- **A `<meta>` tag in the HTML** instead of a header: works for most rules, but not all (for example, it can't block the page being framed). Choose it when you can't set headers.
 - **Report-only mode**: the browser reports what *would* be blocked without blocking it. A safe way to try a new policy first.
-- **Hosting dashboard settings** (Netlify, Vercel and others have their own headers file or config) instead of Cloudflare's `_headers` file.
+- **Hosting settings** (Netlify's `_headers` or `netlify.toml`, Vercel's `vercel.json`) instead of Cloudflare's `_headers` file. Choose the one that matches where the site is hosted.
+- **Server or framework middleware** (Helmet for Node, or Next.js headers): set headers in code. Choose it when the server builds pages itself.
+- **A web application firewall** (such as Cloudflare WAF): blocks bad requests before they arrive. It complements CSP rather than replacing it.
 
 I used a `_headers` file because the site is on Cloudflare Pages and the rules sit in the repo next to the code.
 
